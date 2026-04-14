@@ -1,0 +1,72 @@
+:root {
+--bg: #000000;
+--card: #020202;
+--accent: #000000;
+--text: #ffffff;
+--muted: #000000;
+}
+
+body {
+background: black;
+color: white;
+font-family: Arial, sans-serif;
+}
+
+.navbar {
+background: #000000;
+}
+
+.navbar-brand {
+color:white;
+font-weight: bold;
+}
+
+.nav-link {
+color:white;
+}
+
+header h1 {
+font-size: 2.2rem;
+}
+
+header p {
+color: white;
+}
+
+.card {
+background: black;
+border: 1px solid #222;
+}
+
+.card-text {
+color: white;
+}
+
+h6 {
+color: white;
+}
+
+.btn-buy {
+background: black;
+color: #fff;
+border: none;
+}
+
+footer {
+color: white;
+}
+
+ .logo-xo{
+      font-size: 1.6rem;
+      font-weight: bold;
+      color: #ffffff;
+      letter-spacing: 2px;
+    }
+
+    .navbar-toggler {
+  border-color: white;
+}
+
+.navbar-toggler-icon {
+  filter:white;
+}
